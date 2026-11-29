@@ -16,7 +16,7 @@ e = html.escape
 
 cards = "\n".join(f"""
   <a class="card{' new' if i == 0 else ''}" id="n{s['no']}" data-q="{s['no']} {e(s['name'])} {e(s['region'])} {e(s['hook'])} {e(s.get('keywords',''))}"
-     href="{e(s['link'])}" target="_blank" rel="noopener sponsored">
+     href="{e(s['link'])}" rel="sponsored">
     <span class="no">{s['no']}</span>
     <img src="photos/{e(s['photo'])}" alt="{e(s['name'])}" loading="lazy">
     <div class="txt"><span class="region">{e(s['region'])}</span>
@@ -76,7 +76,7 @@ footer{{margin-top:22px;font-size:11.5px;color:#7a8790;text-align:center;line-he
 <div id="list">{cards}
 </div>
 <p class="empty" id="empty">찾는 숙소가 없어요. 번호를 다시 확인해 주세요.</p>
-<a class="yt" href="{e(d['youtube'])}" target="_blank" rel="noopener">▶ 주말숙소 유튜브 구독하기</a>
+<a class="yt" href="{e(d['youtube'])}">▶ 주말숙소 유튜브 구독하기</a>
 <footer>※ {e(d['disclosure'])}<br>가격·객실 운영은 날짜에 따라 달라질 수 있어요.</footer>
 </main>
 <script>
