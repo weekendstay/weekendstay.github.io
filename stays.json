@@ -5,6 +5,16 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 3,
+      "name": "제주 에코랜드 호텔",
+      "region": "제주",
+      "hook": "숲과 호수에 둘러싸인 호텔 · 야외 수영장",
+      "photo": "jeju-ecoland.jpg",
+      "link": "https://link.coupang.com/a/i4pTQgnZ0K",
+      "added": "2026-11-29",
+      "keywords": "호수 숲 수영장 야외수영장 키즈룸 스크린골프 노래방 가족 아이랑 유럽풍"
+    },
+    {
       "no": 2,
       "name": "그랜드 조선 제주",
       "region": "제주 중문",
