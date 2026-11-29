@@ -5,6 +5,16 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 4,
+      "name": "소노캄 경주",
+      "region": "경북 경주",
+      "hook": "보문호 뷰 인피니티풀 · 5성급 프리미엄 리조트",
+      "photo": "sono-gyeongju.jpg",
+      "link": "https://link.coupang.com/a/i420PbKiXY",
+      "added": "2026-11-30",
+      "keywords": "보문호 호수 인피니티풀 수영장 풀앤스파 5성급 리조트 경주 커플 가족 노을 카바나 소노"
+    },
+    {
       "no": 3,
       "name": "제주 에코랜드 호텔",
       "region": "제주",
