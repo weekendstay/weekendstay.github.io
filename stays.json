@@ -1,0 +1,28 @@
+{
+  "title": "주말숙소",
+  "bio": "이번 주말 어디 가지? 영상 속 숙소 할인가 모음",
+  "youtube": "https://www.youtube.com/@주말숙소",
+  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+  "stays": [
+    {
+      "no": 2,
+      "name": "그랜드 조선 제주",
+      "region": "제주 중문",
+      "hook": "겨울에도 수영되는 5성급 · 사계절 온수풀",
+      "photo": "grand-josun.jpg",
+      "link": "https://link.coupang.com/a/i2Xwyo2zEO",
+      "added": "2026-11-29",
+      "keywords": "수영장 온수풀 키즈 아이랑 가족 겨울 5성급 호텔 바다"
+    },
+    {
+      "no": 1,
+      "name": "쏘타스위트 양양",
+      "region": "강원 양양",
+      "hook": "바다 보이는 감성 스위트",
+      "photo": "sotta-yangyang.jpg",
+      "link": "https://link.coupang.com/a/i2Pbzmp1rM",
+      "added": "2026-11-28",
+      "keywords": "오션뷰 바다 커플 감성 서핑 강원도"
+    }
+  ]
+}
