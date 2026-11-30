@@ -5,6 +5,16 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 10,
+      "name": "여수 라테라스 호텔&리조트",
+      "region": "전남 여수",
+      "hook": "바다 앞 크리스마스 마을 · 투숙객 수영장 무료",
+      "photo": "yeosu-laterrasse.jpg",
+      "link": "https://link.coupang.com/a/i6GD6VmJhY",
+      "added": "2026-12-01",
+      "keywords": "크리스마스 트리 윈터빌리지 마켓 오션뷰 수영장 여수 연말 호캉스 커플"
+    },
+    {
       "no": 9,
       "name": "태안(안면도) 골든비치펜션",
       "region": "충남 태안 안면도",
