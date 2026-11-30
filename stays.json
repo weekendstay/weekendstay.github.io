@@ -5,6 +5,16 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 5,
+      "name": "오레브 핫스프링&스파",
+      "region": "제주 서귀포",
+      "hook": "노천온천 · 실내외 온천풀 · 찜질 (입장권)",
+      "photo": "oreve-spa.jpg",
+      "link": "https://link.coupang.com/a/i5K6qQrh7c",
+      "added": "2026-11-30",
+      "keywords": "온천 노천탕 스파 찜질방 수영장 서귀포 제주 겨울 입장권 아쿠아스파"
+    },
+    {
       "no": 4,
       "name": "소노캄 경주",
       "region": "경북 경주",
