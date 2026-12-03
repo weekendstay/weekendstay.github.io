@@ -5,6 +5,26 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 20,
+      "name": "제주 크리스마스 풀빌라 리조트",
+      "region": "제주 구좌 종달리",
+      "hook": "이름부터 크리스마스 · 발코니 자쿠지 · 1박 6만원대",
+      "photo": "xmas20.jpg",
+      "link": "https://link.coupang.com/a/jbgYgxyYdo",
+      "added": "2026-12-03",
+      "keywords": "제주 크리스마스 자쿠지 발코니 오션뷰 종달리 하도 성산 우도 가성비 커플 애견동반 겨울"
+    },
+    {
+      "no": 19,
+      "name": "해운대 썬클라우드 호텔",
+      "region": "부산 해운대",
+      "hook": "빛축제 해변 도보 · 평일 1박 9만원대 오션뷰",
+      "photo": "suncloud19.jpg",
+      "link": "https://link.coupang.com/a/jbgRZU8wrQ",
+      "added": "2026-12-03",
+      "keywords": "부산 해운대 호텔 오션뷰 빛축제 크리스마스 데이트 광안대교 가성비 커플 겨울"
+    },
+    {
       "no": 18,
       "name": "호텔 마리나베이서울",
       "region": "경기 김포",
