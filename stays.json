@@ -5,6 +5,26 @@
   "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
   "stays": [
     {
+      "no": 18,
+      "name": "호텔 마리나베이서울",
+      "region": "경기 김포",
+      "hook": "물멍하며 쉬는 혼캉스 · 기간한정 특가",
+      "photo": "marina18.jpg",
+      "link": "https://link.coupang.com/a/jaTzOjMNrM",
+      "added": "2026-12-03",
+      "keywords": "김포 호텔 혼캉스 호캉스 물멍 노을 아라마리나 실내수영장 피트니스 김포공항 서울근교 특가"
+    },
+    {
+      "no": 17,
+      "name": "롯데호텔제주",
+      "region": "제주 중문",
+      "hook": "야자수·풍차 바이스시티 감성 · 사계절 온수풀",
+      "photo": "lotte17.jpg",
+      "link": "https://link.coupang.com/a/jaQN5oISyq",
+      "added": "2026-12-03",
+      "keywords": "제주 중문 롯데호텔 온수풀 해온 사계절 수영장 아이랑 가족 겨울 야자수 풍차 바이스시티 GTA"
+    },
+    {
       "no": 16,
       "name": "동부산 온천호텔",
       "region": "부산 기장",
