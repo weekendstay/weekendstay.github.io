@@ -64,9 +64,12 @@ header p{{margin:0;color:#4a5a66;font-size:15px}}
 .hit{{outline:3px solid #0aa3ef;animation:pop .5s}}
 @keyframes pop{{50%{{transform:scale(1.03)}}}}
 .empty{{display:none;text-align:center;color:#7a8790;padding:20px 0}}
+.ad{{background:#fff3cd;border:2px solid #ff8a00;border-radius:14px;padding:12px 14px;margin:0 0 18px;font-size:16px;font-weight:800;color:#222;line-height:1.45;text-align:center}}
+.ad span{{display:inline-block;background:#e8340c;color:#fff;border-radius:6px;padding:1px 8px;margin-right:6px}}
 footer{{margin-top:22px;font-size:11.5px;color:#7a8790;text-align:center;line-height:1.5}}
 </style></head>
 <body><main>
+<p class="ad"><span>광고</span>{e(d['disclosure'])}</p>
 <header><img src="photos/profile.png" alt=""><h1>{e(d['title'])}</h1><p>{e(d['bio'])}</p></header>
 <p class="hint">영상에서 본 <b>숙소 번호</b>나 이름을 검색하세요</p>
 <form class="search" onsubmit="go();return false">
@@ -77,7 +80,7 @@ footer{{margin-top:22px;font-size:11.5px;color:#7a8790;text-align:center;line-he
 </div>
 <p class="empty" id="empty">찾는 숙소가 없어요. 번호를 다시 확인해 주세요.</p>
 <a class="yt" href="{e(d['youtube'])}">▶ 주말숙소 유튜브 구독하기</a>
-<footer>※ {e(d['disclosure'])}<br>가격·객실 운영은 날짜에 따라 달라질 수 있어요.</footer>
+<footer>가격·객실 운영은 날짜에 따라 달라질 수 있어요.</footer>
 </main>
 <script>
 const cards=[...document.querySelectorAll('.card')], q=document.getElementById('q');
