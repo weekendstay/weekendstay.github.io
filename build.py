@@ -8,7 +8,7 @@ from pathlib import Path
 
 here = Path(__file__).parent
 d = json.loads((here / "stays.json").read_text(encoding="utf-8"))
-stays = sorted(d["stays"], key=lambda s: s["no"], reverse=True)
+stays = sorted(d["stays"], key=lambda s: (s.get("pin", False), s["no"]), reverse=True)  # "pin": true puts a stay on top
 assert all(s["link"].startswith("https://") for s in stays), "every stay needs an https link"
 nos = [s["no"] for s in stays]
 assert len(set(nos)) == len(nos), "stay numbers must be unique"
