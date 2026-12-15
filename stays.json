@@ -1,298 +1,308 @@
 {
-  "title": "주말숙소",
-  "bio": "이번 주말 어디 가지? 영상 속 숙소 할인가 모음",
-  "youtube": "https://www.youtube.com/@주말숙소",
-  "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
-  "stays": [
-    {
-      "no": 31,
-      "name": "팬스타 미라클호",
-      "region": "부산 → 오사카",
-      "hook": "바다 위에서 자고 눈 뜨면 오사카 · 저녁·아침 뷔페 포함 · 바다 보이는 수영장·자쿠지 · 선내 사우나",
-      "photo": "panstar31.jpg",
-      "link": "https://link.coupang.com/a/jvvFecOTxA",
-      "added": "2026-12-16",
-      "keywords": "부산 오사카 일본 크루즈 배 페리 팬스타 미라클 선박 뷔페 자쿠지 수영장 사우나 커플 가족 일본여행"
-    },
-    {
-      "no": 28,
-      "name": "산방산애리조트",
-      "region": "제주 서귀포",
-      "hook": "산방산 탄산온천 바로 옆 · 펜션 명함으로 온천 성인 30% 할인 · 산방산뷰 객실 · 복층형 · 공용 바베큐장",
-      "photo": "sanbang28.jpg",
-      "link": "https://link.coupang.com/a/jqezPPRiZU",
-      "added": "2026-12-12",
-      "keywords": "제주 서귀포 산방산 탄산온천 온천 펜션 리조트 복층 가족 커플 바베큐 겨울 유채꽃"
-    },
-    {
-      "no": 27,
-      "name": "더 앤 리조트 호텔&스파",
-      "region": "강원 양양",
-      "hook": "숲속 온천 리조트 · 스파온 2인 포함 객실 · 전 객실 온천수 · 반려견 객실 · 편백 사우나",
-      "photo": "theand27.jpg",
-      "link": "https://link.coupang.com/a/jnevT2woZE",
-      "added": "2026-12-11",
-      "keywords": "양양 더앤 온천 스파 노천탕 사우나 반려견 애견 가족 커플 겨울 숲 리조트"
-    },
-    {
-      "no": 26,
-      "name": "쏠비치 삼척",
-      "region": "강원 삼척",
-      "hook": "산토리니 감성 오션뷰 리조트 · 최대 6명 패밀리룸 · 객실에서 동해 일출 · 오션플레이 워터파크",
-      "photo": "solbeach26.jpg",
-      "link": "https://link.coupang.com/a/jnc81KCYwK",
-      "added": "2026-12-11",
-      "keywords": "삼척 쏠비치 산토리니 동해 오션뷰 바다 일출 리조트 가족 6인 단체 워터파크 키즈룸 겨울"
-    },
-    {
-      "no": 25,
-      "name": "켄싱턴리조트 설악비치",
-      "region": "강원 고성",
-      "hook": "객실 앞이 바로 동해 바다 · 21평 최대 6명 · 오션사우나 · 코코몽 키즈월드",
-      "photo": "kensington25.jpg",
-      "link": "https://link.coupang.com/a/jkGcIoDRDw",
-      "added": "2026-12-09",
-      "keywords": "고성 속초 켄싱턴 설악비치 오션뷰 바다 해변 일출 가족 아이랑 키즈 코코몽 사우나 6인 단체 겨울"
-    },
-    {
-      "no": 24,
-      "name": "락고재 안동 하회 한옥호텔",
-      "region": "경북 안동 하회마을",
-      "hook": "하회마을 입구 도보 1분 · 신상 한옥호텔 · 나무 욕조 객실 · 조식 포함",
-      "photo": "rakkojae24.jpg",
-      "link": "https://link.coupang.com/a/jiiVydlSF2",
-      "added": "2026-12-08",
-      "keywords": "안동 하회마을 한옥 한옥호텔 한옥스테이 락고재 효도여행 부모님 조식 욕조 겨울"
-    },
-    {
-      "no": 23,
-      "name": "백두대간 협곡열차 당일 버스여행",
-      "region": "서울 출발 · 봉화·태백",
-      "hook": "버스·가이드·협곡열차 포함 · 부석사 · 분천 산타마을 · 만항재",
-      "photo": "gorge23.jpg",
-      "link": "https://link.coupang.com/a/jh7TV69BLg",
-      "added": "2026-12-08",
-      "keywords": "협곡열차 백두대간 당일치기 버스여행 기차여행 분천 산타마을 부석사 만항재 겨울 부모님"
-    },
-    {
-      "no": 22,
-      "name": "소노벨 청송 (솔샘온천)",
-      "region": "경북 청송 주왕산",
-      "hook": "정부가 뽑은 겨울 온천 6선 · 솔향 노천탕 · 숲 보이는 실내 온천",
-      "photo": "sonobell22.jpg",
-      "link": "https://link.coupang.com/a/jgiFGpcH5o",
-      "added": "2026-12-07",
-      "keywords": "청송 온천 노천탕 솔샘온천 주왕산 가족 아이랑 겨울 리조트 소노 애플팜"
-    },
-    {
-      "no": 21,
-      "name": "강릉 해안선열차 당일여행 (광화문·잠실 출발)",
-      "region": "강원 강릉·정동진·묵호",
-      "hook": "지자체 지원 특가 · 정동진~묵호 해안선 열차 · 1인 38,900원 (12/8 출발 기준)",
-      "photo": "gangneung21.jpg",
-      "link": "https://link.coupang.com/a/jdm69jBHhY",
-      "added": "2026-12-05",
-      "keywords": "강릉 기차여행 당일치기 해안선열차 정동진 묵호 도째비골 논골담길 안목해변 바다 겨울 서울출발"
-    },
-    {
-      "no": 20,
-      "name": "제주 크리스마스 풀빌라 리조트",
-      "region": "제주 구좌 종달리",
-      "hook": "이름부터 크리스마스 · 발코니 자쿠지 · 1박 6만원대",
-      "photo": "xmas20.jpg",
-      "link": "https://link.coupang.com/a/jbgYgxyYdo",
-      "added": "2026-12-03",
-      "keywords": "제주 크리스마스 자쿠지 발코니 오션뷰 종달리 하도 성산 우도 가성비 커플 애견동반 겨울"
-    },
-    {
-      "no": 19,
-      "name": "해운대 썬클라우드 호텔",
-      "region": "부산 해운대",
-      "hook": "빛축제 해변 도보 · 평일 1박 9만원대 오션뷰",
-      "photo": "suncloud19.jpg",
-      "link": "https://link.coupang.com/a/jbgRZU8wrQ",
-      "added": "2026-12-03",
-      "keywords": "부산 해운대 호텔 오션뷰 빛축제 크리스마스 데이트 광안대교 가성비 커플 겨울"
-    },
-    {
-      "no": 18,
-      "name": "호텔 마리나베이서울",
-      "region": "경기 김포",
-      "hook": "물멍하며 쉬는 혼캉스 · 기간한정 특가",
-      "photo": "marina18.jpg",
-      "link": "https://link.coupang.com/a/jaTzOjMNrM",
-      "added": "2026-12-03",
-      "keywords": "김포 호텔 혼캉스 호캉스 물멍 노을 아라마리나 실내수영장 피트니스 김포공항 서울근교 특가"
-    },
-    {
-      "no": 17,
-      "name": "롯데호텔제주",
-      "region": "제주 중문",
-      "hook": "야자수·풍차 바이스시티 감성 · 사계절 온수풀",
-      "photo": "lotte17.jpg",
-      "link": "https://link.coupang.com/a/jaQN5oISyq",
-      "added": "2026-12-03",
-      "keywords": "제주 중문 롯데호텔 온수풀 해온 사계절 수영장 아이랑 가족 겨울 야자수 풍차 바이스시티 GTA"
-    },
-    {
-      "no": 16,
-      "name": "동부산 온천호텔",
-      "region": "부산 기장",
-      "hook": "전 객실 천연 온천수 · 1박 70,000원~",
-      "photo": "onsen16.jpg",
-      "link": "https://link.coupang.com/a/i9Ss6RBYPY",
-      "added": "2026-12-03",
-      "keywords": "온천 부산 기장 온천호텔 가성비 조식 가족 커플 겨울 스파 무료주차"
-    },
-    {
-      "no": 15,
-      "name": "서해금빛열차 군산·전주 당일 기차여행",
-      "region": "용산 출발 · 군산·전주",
-      "hook": "기차 타고 군산·전주 하루에 · 85,000원~",
-      "photo": "train15.jpg",
-      "link": "https://link.coupang.com/a/i8oWk3qWZ2",
-      "added": "2026-12-02",
-      "keywords": "기차여행 당일치기 서해금빛열차 군산 전주 한옥마을 철길마을 온돌 국내여행"
-    },
-    {
-      "no": 14,
-      "name": "W너와지세다 스파 풀빌라(속초)",
-      "region": "강원 속초",
-      "hook": "전 객실 오션뷰 스파 · 등대해수욕장 바로 앞",
-      "photo": "sokcho-w.jpg",
-      "link": "https://link.coupang.com/a/i8vRCiU7Ii",
-      "added": "2026-12-02",
-      "keywords": "오션뷰 스파 속초 바다 커플 겨울 애견동반 등대해수욕장 강원도"
-    },
-    {
-      "no": 13,
-      "name": "스테이 패스포트 사우나시티(수원)",
-      "region": "경기 수원",
-      "hook": "나만 쓰는 프라이빗 사우나 · 사우나 패키지",
-      "photo": "sauna-city.jpg",
-      "link": "https://link.coupang.com/a/i7BZDUpuN2",
-      "added": "2026-12-02",
-      "keywords": "사우나 프라이빗사우나 수원 서울근교 커플 겨울데이트 욕조 안마의자 일본감성"
-    },
-    {
-      "no": 12,
-      "name": "스플라스 리솜(덕산)",
-      "region": "충남 예산 덕산",
-      "hook": "워터파크 이용권 2장 포함 패키지 · 노천 스파 · 겨울 가족여행",
-      "photo": "splas-resom.jpg",
-      "link": "https://link.coupang.com/a/i7wHDOt1cO",
-      "added": "2026-12-01",
-      "keywords": "워터파크 온천 스파 덕산 예산 충남 가족 아이 겨울 호캉스 이용권"
-    },
-    {
-      "no": 11,
-      "name": "가평 서락나인펜션",
-      "region": "경기 가평",
-      "hook": "서울 근교 프라이빗 노천탕 · 바베큐 · 불멍",
-      "photo": "seorak-nine.jpg",
-      "link": "https://link.coupang.com/a/i6HocZbudo",
-      "added": "2026-12-01",
-      "keywords": "노천탕 자쿠지 프라이빗 서울근교 가평 겨울숙소 바베큐 불멍 수영장 커플"
-    },
-    {
-      "no": 10,
-      "name": "여수 라테라스 호텔&리조트",
-      "region": "전남 여수",
-      "hook": "바다 앞 크리스마스 마을 · 투숙객 수영장 무료",
-      "photo": "yeosu-laterrasse.jpg",
-      "link": "https://link.coupang.com/a/i6GD6VmJhY",
-      "added": "2026-12-01",
-      "keywords": "크리스마스 트리 윈터빌리지 마켓 오션뷰 수영장 여수 연말 호캉스 커플"
-    },
-    {
-      "no": 9,
-      "name": "태안(안면도) 골든비치펜션",
-      "region": "충남 태안 안면도",
-      "hook": "1박 8만원대 오션뷰 · 이글루 돔 무한리필 바베큐",
-      "photo": "goldenbeach.jpg",
-      "link": "https://link.coupang.com/a/i6zuK5rMMS",
-      "added": "2026-12-01",
-      "keywords": "오션뷰 바다 펜션 가성비 바베큐 이글루 글램핑 노을 안면도 태안 커플 가족"
-    },
-    {
-      "no": 8,
-      "name": "니지모리 스튜디오 료칸",
-      "region": "경기 동두천",
-      "hook": "여기가 한국? 일본 마을 같은 료칸 · 노천탕 객실",
-      "photo": "nijimori.jpg",
-      "link": "https://link.coupang.com/a/i6uEUvx9tA",
-      "added": "2026-12-01",
-      "keywords": "료칸 일본 감성 노천탕 다다미 동두천 경기 커플 겨울 등불"
-    },
-    {
-      "no": 7,
-      "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
-      "region": "서울 강남",
-      "hook": "앤틱 로비 크리스마스 트리 · 클래식 유럽풍 객실 · 실내 수영장",
-      "photo": "gm-gangnam.jpg",
-      "link": "https://link.coupang.com/a/i6aovlXKQ8",
-      "added": "2026-11-30",
-      "keywords": "크리스마스 트리 호캉스 서울 강남 앤틱 유럽풍 수영장 클럽라운지 연말"
-    },
-    {
-      "no": 6,
-      "name": "JW 메리어트 제주 리조트 & 스파",
-      "region": "제주 서귀포",
-      "hook": "바다 인피니티풀 · 노을 · 실내 수영장 · 스파",
-      "photo": "jw-jeju.jpg",
-      "link": "https://link.coupang.com/a/i5THnftB0K",
-      "added": "2026-11-30",
-      "keywords": "인피니티풀 수영장 스파 오션뷰 노을 서귀포 외돌개 제주 럭셔리 5성급 호캉스"
-    },
-    {
-      "no": 5,
-      "name": "오레브 핫스프링&스파",
-      "region": "제주 서귀포",
-      "hook": "노천온천 · 실내외 온천풀 · 찜질 (입장권)",
-      "photo": "oreve-spa.jpg",
-      "link": "https://link.coupang.com/a/i5K6qQrh7c",
-      "added": "2026-11-30",
-      "keywords": "온천 노천탕 스파 찜질방 수영장 서귀포 제주 겨울 입장권 아쿠아스파"
-    },
-    {
-      "no": 4,
-      "name": "소노캄 경주",
-      "region": "경북 경주",
-      "hook": "보문호 뷰 인피니티풀 · 5성급 프리미엄 리조트",
-      "photo": "sono-gyeongju.jpg",
-      "link": "https://link.coupang.com/a/i420PbKiXY",
-      "added": "2026-11-30",
-      "keywords": "보문호 호수 인피니티풀 수영장 풀앤스파 5성급 리조트 경주 커플 가족 노을 카바나 소노"
-    },
-    {
-      "no": 3,
-      "name": "제주 에코랜드 호텔",
-      "region": "제주",
-      "hook": "숲과 호수에 둘러싸인 호텔 · 야외 수영장",
-      "photo": "jeju-ecoland.jpg",
-      "link": "https://link.coupang.com/a/i4pTQgnZ0K",
-      "added": "2026-11-29",
-      "keywords": "호수 숲 수영장 야외수영장 키즈룸 스크린골프 노래방 가족 아이랑 유럽풍"
-    },
-    {
-      "no": 2,
-      "name": "그랜드 조선 제주",
-      "region": "제주 중문",
-      "hook": "겨울에도 수영되는 5성급 · 사계절 온수풀",
-      "photo": "grand-josun.jpg",
-      "link": "https://link.coupang.com/a/i2Xwyo2zEO",
-      "added": "2026-11-29",
-      "keywords": "수영장 온수풀 키즈 아이랑 가족 겨울 5성급 호텔 바다"
-    },
-    {
-      "no": 1,
-      "name": "쏘타스위트 양양",
-      "region": "강원 양양",
-      "hook": "바다 보이는 감성 스위트",
-      "photo": "sotta-yangyang.jpg",
-      "link": "https://link.coupang.com/a/i2Pbzmp1rM",
-      "added": "2026-11-28",
-      "keywords": "오션뷰 바다 커플 감성 서핑 강원도"
-    }
-  ]
+ "title": "주말숙소",
+ "bio": "이번 주말 어디 가지? 영상 속 숙소 할인가 모음",
+ "youtube": "https://www.youtube.com/@주말숙소",
+ "disclosure": "이 페이지의 링크는 쿠팡 파트너스 활동의 일환으로, 이에 따른 일정액의 수수료를 제공받습니다.",
+ "stays": [
+  {
+   "no": 32,
+   "name": "엣스테이",
+   "region": "충남 천안",
+   "hook": "한우 화로구이 석식 + 갓 구운 빵 조식 · 웰컴티까지 올인클루시브 · 전 객실 프라이빗 자쿠지 · 객실 11개 료칸",
+   "photo": "atstay32.jpg",
+   "link": "https://link.coupang.com/a/jvD4QN7HgW",
+   "added": "2026-12-16",
+   "keywords": "천안 충청 료칸 한우 화로구이 석식 조식 올인클루시브 자쿠지 프라이빗 다이닝 부모님 효도 커플 겨울"
+  },
+  {
+   "no": 31,
+   "name": "팬스타 미라클호",
+   "region": "부산 → 오사카",
+   "hook": "바다 위에서 자고 눈 뜨면 오사카 · 저녁·아침 뷔페 포함 · 바다 보이는 수영장·자쿠지 · 선내 사우나",
+   "photo": "panstar31.jpg",
+   "link": "https://link.coupang.com/a/jvvFecOTxA",
+   "added": "2026-12-16",
+   "keywords": "부산 오사카 일본 크루즈 배 페리 팬스타 미라클 선박 뷔페 자쿠지 수영장 사우나 커플 가족 일본여행"
+  },
+  {
+   "no": 28,
+   "name": "산방산애리조트",
+   "region": "제주 서귀포",
+   "hook": "산방산 탄산온천 바로 옆 · 펜션 명함으로 온천 성인 30% 할인 · 산방산뷰 객실 · 복층형 · 공용 바베큐장",
+   "photo": "sanbang28.jpg",
+   "link": "https://link.coupang.com/a/jqezPPRiZU",
+   "added": "2026-12-12",
+   "keywords": "제주 서귀포 산방산 탄산온천 온천 펜션 리조트 복층 가족 커플 바베큐 겨울 유채꽃"
+  },
+  {
+   "no": 27,
+   "name": "더 앤 리조트 호텔&스파",
+   "region": "강원 양양",
+   "hook": "숲속 온천 리조트 · 스파온 2인 포함 객실 · 전 객실 온천수 · 반려견 객실 · 편백 사우나",
+   "photo": "theand27.jpg",
+   "link": "https://link.coupang.com/a/jnevT2woZE",
+   "added": "2026-12-11",
+   "keywords": "양양 더앤 온천 스파 노천탕 사우나 반려견 애견 가족 커플 겨울 숲 리조트"
+  },
+  {
+   "no": 26,
+   "name": "쏠비치 삼척",
+   "region": "강원 삼척",
+   "hook": "산토리니 감성 오션뷰 리조트 · 최대 6명 패밀리룸 · 객실에서 동해 일출 · 오션플레이 워터파크",
+   "photo": "solbeach26.jpg",
+   "link": "https://link.coupang.com/a/jnc81KCYwK",
+   "added": "2026-12-11",
+   "keywords": "삼척 쏠비치 산토리니 동해 오션뷰 바다 일출 리조트 가족 6인 단체 워터파크 키즈룸 겨울"
+  },
+  {
+   "no": 25,
+   "name": "켄싱턴리조트 설악비치",
+   "region": "강원 고성",
+   "hook": "객실 앞이 바로 동해 바다 · 21평 최대 6명 · 오션사우나 · 코코몽 키즈월드",
+   "photo": "kensington25.jpg",
+   "link": "https://link.coupang.com/a/jkGcIoDRDw",
+   "added": "2026-12-09",
+   "keywords": "고성 속초 켄싱턴 설악비치 오션뷰 바다 해변 일출 가족 아이랑 키즈 코코몽 사우나 6인 단체 겨울"
+  },
+  {
+   "no": 24,
+   "name": "락고재 안동 하회 한옥호텔",
+   "region": "경북 안동 하회마을",
+   "hook": "하회마을 입구 도보 1분 · 신상 한옥호텔 · 나무 욕조 객실 · 조식 포함",
+   "photo": "rakkojae24.jpg",
+   "link": "https://link.coupang.com/a/jiiVydlSF2",
+   "added": "2026-12-08",
+   "keywords": "안동 하회마을 한옥 한옥호텔 한옥스테이 락고재 효도여행 부모님 조식 욕조 겨울"
+  },
+  {
+   "no": 23,
+   "name": "백두대간 협곡열차 당일 버스여행",
+   "region": "서울 출발 · 봉화·태백",
+   "hook": "버스·가이드·협곡열차 포함 · 부석사 · 분천 산타마을 · 만항재",
+   "photo": "gorge23.jpg",
+   "link": "https://link.coupang.com/a/jh7TV69BLg",
+   "added": "2026-12-08",
+   "keywords": "협곡열차 백두대간 당일치기 버스여행 기차여행 분천 산타마을 부석사 만항재 겨울 부모님"
+  },
+  {
+   "no": 22,
+   "name": "소노벨 청송 (솔샘온천)",
+   "region": "경북 청송 주왕산",
+   "hook": "정부가 뽑은 겨울 온천 6선 · 솔향 노천탕 · 숲 보이는 실내 온천",
+   "photo": "sonobell22.jpg",
+   "link": "https://link.coupang.com/a/jgiFGpcH5o",
+   "added": "2026-12-07",
+   "keywords": "청송 온천 노천탕 솔샘온천 주왕산 가족 아이랑 겨울 리조트 소노 애플팜"
+  },
+  {
+   "no": 21,
+   "name": "강릉 해안선열차 당일여행 (광화문·잠실 출발)",
+   "region": "강원 강릉·정동진·묵호",
+   "hook": "지자체 지원 특가 · 정동진~묵호 해안선 열차 · 1인 38,900원 (12/8 출발 기준)",
+   "photo": "gangneung21.jpg",
+   "link": "https://link.coupang.com/a/jdm69jBHhY",
+   "added": "2026-12-05",
+   "keywords": "강릉 기차여행 당일치기 해안선열차 정동진 묵호 도째비골 논골담길 안목해변 바다 겨울 서울출발"
+  },
+  {
+   "no": 20,
+   "name": "제주 크리스마스 풀빌라 리조트",
+   "region": "제주 구좌 종달리",
+   "hook": "이름부터 크리스마스 · 발코니 자쿠지 · 1박 6만원대",
+   "photo": "xmas20.jpg",
+   "link": "https://link.coupang.com/a/jbgYgxyYdo",
+   "added": "2026-12-03",
+   "keywords": "제주 크리스마스 자쿠지 발코니 오션뷰 종달리 하도 성산 우도 가성비 커플 애견동반 겨울"
+  },
+  {
+   "no": 19,
+   "name": "해운대 썬클라우드 호텔",
+   "region": "부산 해운대",
+   "hook": "빛축제 해변 도보 · 평일 1박 9만원대 오션뷰",
+   "photo": "suncloud19.jpg",
+   "link": "https://link.coupang.com/a/jbgRZU8wrQ",
+   "added": "2026-12-03",
+   "keywords": "부산 해운대 호텔 오션뷰 빛축제 크리스마스 데이트 광안대교 가성비 커플 겨울"
+  },
+  {
+   "no": 18,
+   "name": "호텔 마리나베이서울",
+   "region": "경기 김포",
+   "hook": "물멍하며 쉬는 혼캉스 · 기간한정 특가",
+   "photo": "marina18.jpg",
+   "link": "https://link.coupang.com/a/jaTzOjMNrM",
+   "added": "2026-12-03",
+   "keywords": "김포 호텔 혼캉스 호캉스 물멍 노을 아라마리나 실내수영장 피트니스 김포공항 서울근교 특가"
+  },
+  {
+   "no": 17,
+   "name": "롯데호텔제주",
+   "region": "제주 중문",
+   "hook": "야자수·풍차 바이스시티 감성 · 사계절 온수풀",
+   "photo": "lotte17.jpg",
+   "link": "https://link.coupang.com/a/jaQN5oISyq",
+   "added": "2026-12-03",
+   "keywords": "제주 중문 롯데호텔 온수풀 해온 사계절 수영장 아이랑 가족 겨울 야자수 풍차 바이스시티 GTA"
+  },
+  {
+   "no": 16,
+   "name": "동부산 온천호텔",
+   "region": "부산 기장",
+   "hook": "전 객실 천연 온천수 · 1박 70,000원~",
+   "photo": "onsen16.jpg",
+   "link": "https://link.coupang.com/a/i9Ss6RBYPY",
+   "added": "2026-12-03",
+   "keywords": "온천 부산 기장 온천호텔 가성비 조식 가족 커플 겨울 스파 무료주차"
+  },
+  {
+   "no": 15,
+   "name": "서해금빛열차 군산·전주 당일 기차여행",
+   "region": "용산 출발 · 군산·전주",
+   "hook": "기차 타고 군산·전주 하루에 · 85,000원~",
+   "photo": "train15.jpg",
+   "link": "https://link.coupang.com/a/i8oWk3qWZ2",
+   "added": "2026-12-02",
+   "keywords": "기차여행 당일치기 서해금빛열차 군산 전주 한옥마을 철길마을 온돌 국내여행"
+  },
+  {
+   "no": 14,
+   "name": "W너와지세다 스파 풀빌라(속초)",
+   "region": "강원 속초",
+   "hook": "전 객실 오션뷰 스파 · 등대해수욕장 바로 앞",
+   "photo": "sokcho-w.jpg",
+   "link": "https://link.coupang.com/a/i8vRCiU7Ii",
+   "added": "2026-12-02",
+   "keywords": "오션뷰 스파 속초 바다 커플 겨울 애견동반 등대해수욕장 강원도"
+  },
+  {
+   "no": 13,
+   "name": "스테이 패스포트 사우나시티(수원)",
+   "region": "경기 수원",
+   "hook": "나만 쓰는 프라이빗 사우나 · 사우나 패키지",
+   "photo": "sauna-city.jpg",
+   "link": "https://link.coupang.com/a/i7BZDUpuN2",
+   "added": "2026-12-02",
+   "keywords": "사우나 프라이빗사우나 수원 서울근교 커플 겨울데이트 욕조 안마의자 일본감성"
+  },
+  {
+   "no": 12,
+   "name": "스플라스 리솜(덕산)",
+   "region": "충남 예산 덕산",
+   "hook": "워터파크 이용권 2장 포함 패키지 · 노천 스파 · 겨울 가족여행",
+   "photo": "splas-resom.jpg",
+   "link": "https://link.coupang.com/a/i7wHDOt1cO",
+   "added": "2026-12-01",
+   "keywords": "워터파크 온천 스파 덕산 예산 충남 가족 아이 겨울 호캉스 이용권"
+  },
+  {
+   "no": 11,
+   "name": "가평 서락나인펜션",
+   "region": "경기 가평",
+   "hook": "서울 근교 프라이빗 노천탕 · 바베큐 · 불멍",
+   "photo": "seorak-nine.jpg",
+   "link": "https://link.coupang.com/a/i6HocZbudo",
+   "added": "2026-12-01",
+   "keywords": "노천탕 자쿠지 프라이빗 서울근교 가평 겨울숙소 바베큐 불멍 수영장 커플"
+  },
+  {
+   "no": 10,
+   "name": "여수 라테라스 호텔&리조트",
+   "region": "전남 여수",
+   "hook": "바다 앞 크리스마스 마을 · 투숙객 수영장 무료",
+   "photo": "yeosu-laterrasse.jpg",
+   "link": "https://link.coupang.com/a/i6GD6VmJhY",
+   "added": "2026-12-01",
+   "keywords": "크리스마스 트리 윈터빌리지 마켓 오션뷰 수영장 여수 연말 호캉스 커플"
+  },
+  {
+   "no": 9,
+   "name": "태안(안면도) 골든비치펜션",
+   "region": "충남 태안 안면도",
+   "hook": "1박 8만원대 오션뷰 · 이글루 돔 무한리필 바베큐",
+   "photo": "goldenbeach.jpg",
+   "link": "https://link.coupang.com/a/i6zuK5rMMS",
+   "added": "2026-12-01",
+   "keywords": "오션뷰 바다 펜션 가성비 바베큐 이글루 글램핑 노을 안면도 태안 커플 가족"
+  },
+  {
+   "no": 8,
+   "name": "니지모리 스튜디오 료칸",
+   "region": "경기 동두천",
+   "hook": "여기가 한국? 일본 마을 같은 료칸 · 노천탕 객실",
+   "photo": "nijimori.jpg",
+   "link": "https://link.coupang.com/a/i6uEUvx9tA",
+   "added": "2026-12-01",
+   "keywords": "료칸 일본 감성 노천탕 다다미 동두천 경기 커플 겨울 등불"
+  },
+  {
+   "no": 7,
+   "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남",
+   "region": "서울 강남",
+   "hook": "앤틱 로비 크리스마스 트리 · 클래식 유럽풍 객실 · 실내 수영장",
+   "photo": "gm-gangnam.jpg",
+   "link": "https://link.coupang.com/a/i6aovlXKQ8",
+   "added": "2026-11-30",
+   "keywords": "크리스마스 트리 호캉스 서울 강남 앤틱 유럽풍 수영장 클럽라운지 연말"
+  },
+  {
+   "no": 6,
+   "name": "JW 메리어트 제주 리조트 & 스파",
+   "region": "제주 서귀포",
+   "hook": "바다 인피니티풀 · 노을 · 실내 수영장 · 스파",
+   "photo": "jw-jeju.jpg",
+   "link": "https://link.coupang.com/a/i5THnftB0K",
+   "added": "2026-11-30",
+   "keywords": "인피니티풀 수영장 스파 오션뷰 노을 서귀포 외돌개 제주 럭셔리 5성급 호캉스"
+  },
+  {
+   "no": 5,
+   "name": "오레브 핫스프링&스파",
+   "region": "제주 서귀포",
+   "hook": "노천온천 · 실내외 온천풀 · 찜질 (입장권)",
+   "photo": "oreve-spa.jpg",
+   "link": "https://link.coupang.com/a/i5K6qQrh7c",
+   "added": "2026-11-30",
+   "keywords": "온천 노천탕 스파 찜질방 수영장 서귀포 제주 겨울 입장권 아쿠아스파"
+  },
+  {
+   "no": 4,
+   "name": "소노캄 경주",
+   "region": "경북 경주",
+   "hook": "보문호 뷰 인피니티풀 · 5성급 프리미엄 리조트",
+   "photo": "sono-gyeongju.jpg",
+   "link": "https://link.coupang.com/a/i420PbKiXY",
+   "added": "2026-11-30",
+   "keywords": "보문호 호수 인피니티풀 수영장 풀앤스파 5성급 리조트 경주 커플 가족 노을 카바나 소노"
+  },
+  {
+   "no": 3,
+   "name": "제주 에코랜드 호텔",
+   "region": "제주",
+   "hook": "숲과 호수에 둘러싸인 호텔 · 야외 수영장",
+   "photo": "jeju-ecoland.jpg",
+   "link": "https://link.coupang.com/a/i4pTQgnZ0K",
+   "added": "2026-11-29",
+   "keywords": "호수 숲 수영장 야외수영장 키즈룸 스크린골프 노래방 가족 아이랑 유럽풍"
+  },
+  {
+   "no": 2,
+   "name": "그랜드 조선 제주",
+   "region": "제주 중문",
+   "hook": "겨울에도 수영되는 5성급 · 사계절 온수풀",
+   "photo": "grand-josun.jpg",
+   "link": "https://link.coupang.com/a/i2Xwyo2zEO",
+   "added": "2026-11-29",
+   "keywords": "수영장 온수풀 키즈 아이랑 가족 겨울 5성급 호텔 바다"
+  },
+  {
+   "no": 1,
+   "name": "쏘타스위트 양양",
+   "region": "강원 양양",
+   "hook": "바다 보이는 감성 스위트",
+   "photo": "sotta-yangyang.jpg",
+   "link": "https://link.coupang.com/a/i2Pbzmp1rM",
+   "added": "2026-11-28",
+   "keywords": "오션뷰 바다 커플 감성 서핑 강원도"
+  }
+ ]
 }
