@@ -10,12 +10,12 @@ here = Path(__file__).parent
 d = json.loads((here / "stays.json").read_text(encoding="utf-8"))
 stays = sorted(d["stays"], key=lambda s: (s.get("pin", False), s["no"]), reverse=True)  # "pin": true puts a stay on top
 assert all(s["link"].startswith("https://") for s in stays), "every stay needs an https link"
-nos = [s["no"] for s in stays]
+nos = [s["no"] for s in stays if "rank" not in s]  # a ranking video lists several stays under one number
 assert len(set(nos)) == len(nos), "stay numbers must be unique"
 e = html.escape
 
 cards = "\n".join(f"""
-  <a class="card{' new' if i == 0 else ''}" id="n{s['no']}" data-q="{s['no']} {e(s['name'])} {e(s['region'])} {e(s['hook'])} {e(s.get('keywords',''))}"
+  <a class="card{' new' if i == 0 else ''}" data-no="{s['no']}" data-q="{s['no']} {e(s['name'])} {e(s['region'])} {e(s['hook'])} {e(s.get('keywords',''))}"
      href="{e(s['link'])}" rel="sponsored">
     <span class="no">{s['no']}</span>
     <img src="photos/{e(s['photo'])}" alt="{e(s['name'])}" loading="lazy">
@@ -89,7 +89,7 @@ function filter(){{
   let n=0;
   cards.forEach(c=>{{
     // a bare number matches that stay number exactly; words match name/region/description
-    const ok=!t || (/^\\d+$/.test(t) ? c.id==='n'+t : c.dataset.q.includes(t));
+    const ok=!t || (/^\\d+$/.test(t) ? c.dataset.no===t : c.dataset.q.includes(t));
     c.style.display=ok?'':'none'; c.classList.remove('hit'); if(ok)n++;
   }});
   document.getElementById('empty').style.display=n?'none':'block';
